@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Homepage</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      width: 100%;
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      position: relative; /* for absolute positioning inside */
+    }
+
+    .button-container {
+      position: absolute;
+      bottom: 40px; /* distance from bottom */
+      width: 100%;
+      display: flex;
+      justify-content: space-between; /* left, center, right */
+      padding: 0 175px; /* space from edges */
+      box-sizing: border-box;
+    }
+
+    .btn {
+      padding: 20px 50px;
+      font-size: 24px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background-color: #86CEEB;
+      color: white;
+      text-decoration: none;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      background-color: #87CEEB;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="button-container">
+    <a href="page2.html" class="btn">click me</a>
+    <a href="page3.html" class="btn">click me</a>
+  </div>
+
+</body>
+</html>
